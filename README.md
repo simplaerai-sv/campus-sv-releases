@@ -1,5 +1,18 @@
 # Campus SV — builds
 
+## ⬇️ Download / Завантажити
+
+### **[→ Latest release: all files / Останній реліз: усі файли](https://github.com/simplaerai-sv/campus-sv-releases/releases/latest)**
+
+Open the link and pick the file under **Assets** / Відкрий посилання й вибери файл у розділі **Assets**:
+
+| | File / Файл |
+|---|---|
+| 🍎 macOS (Apple Silicon) | `Campus-SV-<version>-arm64.zip` |
+| 🤖 Android | `Campus-SV-<date>-arm64.apk` |
+
+Older versions / Попередні версії: [all releases / усі релізи](https://github.com/simplaerai-sv/campus-sv-releases/releases)
+
 Ready-to-install builds of **Campus SV** (macOS Apple Silicon and Android). This repository holds releases only; it contains no source code.
 
 Campus SV is an **unofficial fork based on the T3 Code source code**. It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc. The original source code is MIT-licensed; see [LICENSE](LICENSE).
